@@ -17,6 +17,12 @@
       breakOcc: needNights / DAYS, breakNights: needNights,
       breakRate: nights > 0 && v.fee < 1 ? Math.max(0, (v.fixed / nights - perStay / v.stay) / (1 - v.fee)) : Infinity };
   }
-  g.HostCalc = { reprice, month, DAYS };
+  /* Every payday of a year for weekly or two-weekly pay. any = [y, m, d] of one payday; returns 12 lists of days. */
+  function paydays(any, step, year) {
+    const D = 864e5, t0 = Date.UTC(any[0], any[1] - 1, any[2]) / D, out = Array.from({ length: 12 }, () => []);
+    for (let t = Date.UTC(year, 0, 1) / D; t < Date.UTC(year + 1, 0, 1) / D; t++) if ((((t - t0) % step) + step) % step === 0) { const d = new Date(t * D); out[d.getUTCMonth()].push(d.getUTCDate()); }
+    return out;
+  }
+  g.HostCalc = { reprice, month, paydays, DAYS };
   if (typeof module !== "undefined") module.exports = g.HostCalc;
 })(typeof window !== "undefined" ? window : globalThis);
