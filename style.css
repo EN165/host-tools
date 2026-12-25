@@ -70,3 +70,11 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.25rem 0 2.5rem
   .wrap,.tool{display:block;max-width:none;margin:0;padding:0}
   .sheet{box-shadow:none;width:100vw;height:100vh;aspect-ratio:auto;break-inside:avoid}
 }
+/* Bảng trong bài và khối công cụ liên quan */
+.scroll{overflow-x:auto;margin:1rem 0}
+.data{border-collapse:collapse;min-width:min(100%,24rem);background:var(--paper)}
+.data td,.data th{padding:.5rem .8rem;border:1px solid var(--line);text-align:left;vertical-align:top;font-variant-numeric:tabular-nums}
+.data thead th{background:var(--ink);color:#fff;font-weight:700}
+.data tbody th{font-weight:400}
+.find{max-width:24rem;margin:1.5rem 0 .5rem}
+.more{border-top:1px solid #a9bcbd;margin-top:3rem}

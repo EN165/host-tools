@@ -23,6 +23,11 @@
     for (let t = Date.UTC(year, 0, 1) / D; t < Date.UTC(year + 1, 0, 1) / D; t++) if ((((t - t0) % step) + step) % step === 0) { const d = new Date(t * D); out[d.getUTCMonth()].push(d.getUTCDate()); }
     return out;
   }
-  g.HostCalc = { reprice, month, paydays, DAYS };
+  /* From the gross amount on a 1099-K down to the money that should have reached the bank. */
+  function bridge(v) {
+    const expected = v.gross - v.fees - v.refunds - v.cohost - v.other;
+    return { expected, gap: v.bank - expected };
+  }
+  g.HostCalc = { reprice, month, paydays, bridge, DAYS };
   if (typeof module !== "undefined") module.exports = g.HostCalc;
 })(typeof window !== "undefined" ? window : globalThis);
