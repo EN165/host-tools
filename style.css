@@ -78,3 +78,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.25rem 0 2.5rem
 .data tbody th{font-weight:400}
 .find{max-width:24rem;margin:1.5rem 0 .5rem}
 .more{border-top:1px solid #a9bcbd;margin-top:3rem}
+/* Trang đo lời thiền */
+textarea{width:100%;font:inherit;color:inherit;background:var(--paper);border:1px solid #8fa5a8;border-radius:5px;padding:.7rem .8rem;resize:vertical;margin-top:.35rem;min-height:14rem}
+.slip h2.sm{font-size:1.3rem;margin:1.4rem 0 .3rem}.slip ol{margin:0;padding-left:1.4rem}.slip li{font-variant-numeric:tabular-nums}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.25rem;margin:1rem 0}.clips figure{margin:0;background:var(--paper);padding:1rem;border-top:4px solid var(--teal)}.clips audio{width:100%;margin-top:.7rem;display:block}
