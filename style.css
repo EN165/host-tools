@@ -82,3 +82,10 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.25rem 0 2.5rem
 textarea{width:100%;font:inherit;color:inherit;background:var(--paper);border:1px solid #8fa5a8;border-radius:5px;padding:.7rem .8rem;resize:vertical;margin-top:.35rem;min-height:14rem}
 .slip h2.sm{font-size:1.3rem;margin:1.4rem 0 .3rem}.slip ol{margin:0;padding-left:1.4rem}.slip li{font-variant-numeric:tabular-nums}
 .clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.25rem;margin:1rem 0}.clips figure{margin:0;background:var(--paper);padding:1rem;border-top:4px solid var(--teal)}.clips audio{width:100%;margin-top:.7rem;display:block}
+/* Đọc tệp CSV của Airbnb */
+.file{background:var(--paper);border-top:6px solid var(--teal);padding:.25rem clamp(1rem,3vw,1.75rem) 1.25rem;margin:2rem 0}.file h2{margin-top:1.25rem}
+.file .big{font:clamp(2.2rem,6vw,3rem)/1.05 var(--serif);font-variant-numeric:lining-nums;margin:.1rem 0 .4rem}
+.pick{display:flex;flex-wrap:wrap;gap:.75rem 1rem;align-items:center;max-width:none}.pick label{flex-basis:100%;font-weight:700}.pick input{max-width:100%;min-width:0}
+input[type=file]::file-selector-button{font:inherit;font-weight:700;background:var(--teal);color:#fff;border:0;border-radius:5px;padding:.65rem 1.1rem;margin-right:.8rem;cursor:pointer}
+.plain{background:none;border:1px solid #8fa5a8;border-radius:5px;padding:.6rem 1rem;cursor:pointer}#f-yr select{min-height:2.75rem;padding:.35rem .6rem;border:1px solid #8fa5a8;border-radius:5px;background:var(--paper)}
+#f-rows td{text-align:right}#f-rows td:last-child{text-align:left}
